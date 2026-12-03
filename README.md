@@ -584,3 +584,6 @@ The build also keeps timestamped Git-SHA archives such as:
 
 Copy `target/jenkins-bridge.zip` into the TeamCity data directory's `plugins`
 folder, then restart TeamCity.
+
+## Compatibility
+
